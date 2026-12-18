@@ -1,6 +1,7 @@
 import os
 
 # Auto-reply from management. Management, as ever, is a cat.
+# Urgent means the treat bag; everything else goes off the counter.
 ENTRY = """I am currently asleep in a sunbeam and will not be reading this. If urgent, shake the treat bag; otherwise your message has been knocked off the counter."""
 LIMIT = 200
 
